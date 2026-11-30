@@ -1,0 +1,19 @@
+{
+  "exp_name": "E14_resnet18_strong",
+  "model": "resnet18",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.8702,
+  "best_epoch": 27,
+  "updated_at": "20:03:34",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.001747217303659353,
+    "train_acc": 1.0,
+    "val_loss": 0.45840123834609986,
+    "val_acc": 0.868,
+    "lr": 0.00013695261579316508,
+    "epoch_time": 23.990435361862183,
+    "is_best": false
+  }
+}

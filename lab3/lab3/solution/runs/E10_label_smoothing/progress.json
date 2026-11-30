@@ -1,0 +1,19 @@
+{
+  "exp_name": "E10_label_smoothing",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.8434,
+  "best_epoch": 28,
+  "updated_at": "19:44:53",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.8441092281023661,
+    "train_acc": 0.8872,
+    "val_loss": 0.902480675983429,
+    "val_acc": 0.8412,
+    "lr": 0.00013695261579316508,
+    "epoch_time": 2.3201398849487305,
+    "is_best": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "exp_name": "E7_resnet18_se",
+  "model": "resnet18_se",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.8606,
+  "best_epoch": 27,
+  "updated_at": "19:28:41",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.0025039898180299336,
+    "train_acc": 1.0,
+    "val_loss": 0.4664997241020203,
+    "val_acc": 0.8586,
+    "lr": 0.00013695261579316508,
+    "epoch_time": 24.487632751464844,
+    "is_best": false
+  }
+}

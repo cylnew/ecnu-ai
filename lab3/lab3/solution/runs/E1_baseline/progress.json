@@ -1,0 +1,19 @@
+{
+  "exp_name": "E1_baseline",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.7614,
+  "best_epoch": 24,
+  "updated_at": "18:56:03",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.13806071577072143,
+    "train_acc": 0.9548666666666666,
+    "val_loss": 1.0916411949157714,
+    "val_acc": 0.7506,
+    "lr": 0.05,
+    "epoch_time": 2.039684295654297,
+    "is_best": false
+  }
+}

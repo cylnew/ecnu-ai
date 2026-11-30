@@ -1,0 +1,19 @@
+{
+  "exp_name": "E3_bn_aug",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.7818,
+  "best_epoch": 21,
+  "updated_at": "18:59:45",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.1357721577803294,
+    "train_acc": 0.9526222222222223,
+    "val_loss": 0.8555734615325927,
+    "val_acc": 0.7742,
+    "lr": 0.05,
+    "epoch_time": 2.044137477874756,
+    "is_best": false
+  }
+}

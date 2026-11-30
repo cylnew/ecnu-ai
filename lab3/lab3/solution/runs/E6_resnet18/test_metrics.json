@@ -1,0 +1,226 @@
+{
+  "overall": {
+    "overall_accuracy": 0.8568,
+    "macro_precision": 0.8557747175475994,
+    "macro_recall": 0.8568,
+    "macro_f1": 0.8559912840721067,
+    "weighted_recall": 0.8568,
+    "weighted_f1": 0.8559912840721067,
+    "num_samples": 10000,
+    "num_correct": 8568
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "airplane",
+      "precision": 0.8624031007751938,
+      "recall": 0.89,
+      "f1": 0.8759842519685039,
+      "support": 1000,
+      "correct": 890
+    },
+    {
+      "class_id": 1,
+      "class_name": "automobile",
+      "precision": 0.9307616221562809,
+      "recall": 0.941,
+      "f1": 0.9358528095474887,
+      "support": 1000,
+      "correct": 941
+    },
+    {
+      "class_id": 2,
+      "class_name": "bird",
+      "precision": 0.8326133909287257,
+      "recall": 0.771,
+      "f1": 0.8006230529595015,
+      "support": 1000,
+      "correct": 771
+    },
+    {
+      "class_id": 3,
+      "class_name": "cat",
+      "precision": 0.7372881355932204,
+      "recall": 0.696,
+      "f1": 0.7160493827160493,
+      "support": 1000,
+      "correct": 696
+    },
+    {
+      "class_id": 4,
+      "class_name": "deer",
+      "precision": 0.8290258449304175,
+      "recall": 0.834,
+      "f1": 0.831505483549352,
+      "support": 1000,
+      "correct": 834
+    },
+    {
+      "class_id": 5,
+      "class_name": "dog",
+      "precision": 0.785,
+      "recall": 0.785,
+      "f1": 0.785,
+      "support": 1000,
+      "correct": 785
+    },
+    {
+      "class_id": 6,
+      "class_name": "frog",
+      "precision": 0.8582230623818525,
+      "recall": 0.908,
+      "f1": 0.8824101068999028,
+      "support": 1000,
+      "correct": 908
+    },
+    {
+      "class_id": 7,
+      "class_name": "horse",
+      "precision": 0.896,
+      "recall": 0.896,
+      "f1": 0.8960000000000001,
+      "support": 1000,
+      "correct": 896
+    },
+    {
+      "class_id": 8,
+      "class_name": "ship",
+      "precision": 0.9020368574199806,
+      "recall": 0.93,
+      "f1": 0.915805022156573,
+      "support": 1000,
+      "correct": 930
+    },
+    {
+      "class_id": 9,
+      "class_name": "truck",
+      "precision": 0.9243951612903226,
+      "recall": 0.917,
+      "f1": 0.9206827309236947,
+      "support": 1000,
+      "correct": 917
+    }
+  ],
+  "confusion_matrix": [
+    [
+      890,
+      9,
+      20,
+      10,
+      4,
+      3,
+      7,
+      7,
+      34,
+      16
+    ],
+    [
+      7,
+      941,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      9,
+      34
+    ],
+    [
+      45,
+      0,
+      771,
+      38,
+      45,
+      31,
+      49,
+      13,
+      7,
+      1
+    ],
+    [
+      22,
+      7,
+      36,
+      696,
+      40,
+      128,
+      40,
+      12,
+      14,
+      5
+    ],
+    [
+      13,
+      2,
+      37,
+      34,
+      834,
+      17,
+      25,
+      30,
+      7,
+      1
+    ],
+    [
+      6,
+      0,
+      23,
+      105,
+      31,
+      785,
+      16,
+      29,
+      4,
+      1
+    ],
+    [
+      6,
+      0,
+      17,
+      23,
+      18,
+      13,
+      908,
+      5,
+      7,
+      3
+    ],
+    [
+      5,
+      2,
+      12,
+      27,
+      28,
+      20,
+      3,
+      896,
+      4,
+      3
+    ],
+    [
+      26,
+      14,
+      5,
+      7,
+      1,
+      0,
+      4,
+      2,
+      930,
+      11
+    ],
+    [
+      12,
+      36,
+      3,
+      3,
+      3,
+      2,
+      5,
+      4,
+      15,
+      917
+    ]
+  ]
+}

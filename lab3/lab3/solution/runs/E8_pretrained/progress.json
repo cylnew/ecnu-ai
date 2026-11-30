@@ -1,0 +1,19 @@
+{
+  "exp_name": "E8_pretrained",
+  "model": "pretrained_resnet18",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.947,
+  "best_epoch": 12,
+  "updated_at": "19:41:09",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.00040287747791347404,
+    "train_acc": 1.0,
+    "val_loss": 0.20107814422920348,
+    "val_acc": 0.945,
+    "lr": 2.7390523158633e-05,
+    "epoch_time": 23.925822496414185,
+    "is_best": false
+  }
+}

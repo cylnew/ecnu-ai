@@ -1,0 +1,19 @@
+{
+  "exp_name": "E11_earlystop",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.841,
+  "best_epoch": 28,
+  "updated_at": "19:46:45",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.3483783280902439,
+    "train_acc": 0.8808,
+    "val_loss": 0.4745412990093231,
+    "val_acc": 0.8406,
+    "lr": 0.00013695261579316508,
+    "epoch_time": 2.13862681388855,
+    "is_best": false
+  }
+}

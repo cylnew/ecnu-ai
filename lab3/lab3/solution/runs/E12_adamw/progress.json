@@ -1,0 +1,19 @@
+{
+  "exp_name": "E12_adamw",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.7234,
+  "best_epoch": 30,
+  "updated_at": "19:48:42",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.8196790349536471,
+    "train_acc": 0.7144222222222222,
+    "val_loss": 0.7795652299880982,
+    "val_acc": 0.7234,
+    "lr": 4.019860075974162e-05,
+    "epoch_time": 2.191317319869995,
+    "is_best": true
+  }
+}

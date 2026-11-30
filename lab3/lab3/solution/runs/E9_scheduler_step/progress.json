@@ -1,0 +1,19 @@
+{
+  "exp_name": "E9_scheduler_step",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.82,
+  "best_epoch": 29,
+  "updated_at": "19:42:56",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.5154502510918512,
+    "train_acc": 0.8225333333333333,
+    "val_loss": 0.5247063114166259,
+    "val_acc": 0.818,
+    "lr": 5.0000000000000016e-05,
+    "epoch_time": 2.0084290504455566,
+    "is_best": false
+  }
+}

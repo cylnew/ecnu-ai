@@ -1,0 +1,19 @@
+{
+  "exp_name": "E4_bn_aug_drop",
+  "model": "simple_cnn",
+  "epoch": 30,
+  "total_epochs": 30,
+  "best_val_acc": 0.7944,
+  "best_epoch": 26,
+  "updated_at": "19:01:37",
+  "last_epoch": {
+    "epoch": 30,
+    "train_loss": 0.6047003268665737,
+    "train_acc": 0.7937555555555555,
+    "val_loss": 0.6464007860183716,
+    "val_acc": 0.7734,
+    "lr": 0.05,
+    "epoch_time": 2.313042163848877,
+    "is_best": false
+  }
+}

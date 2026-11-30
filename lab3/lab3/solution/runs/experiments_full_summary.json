@@ -1,0 +1,1710 @@
+[
+  {
+    "exp_name": "E1_baseline",
+    "description": "基线：SimpleCNN，无 BN、无增强、无调度",
+    "model": "simple_cnn",
+    "test_acc": 0.7529,
+    "test_loss": 1.0709276424407959,
+    "best_val_acc": 0.7614,
+    "best_epoch": 24,
+    "num_params": 620362,
+    "epochs_run": 30,
+    "train_time_min": 1.52,
+    "use_aug": false,
+    "aug_level": "basic",
+    "scheduler": "none",
+    "optimizer": "sgd",
+    "dropout": 0.0,
+    "use_bn": false,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.7529,
+      "macro_precision": 0.7518437950539869,
+      "macro_recall": 0.7528999999999999,
+      "macro_f1": 0.7512282297386921,
+      "weighted_recall": 0.7529,
+      "weighted_f1": 0.7512282297386921,
+      "num_samples": 10000,
+      "num_correct": 7529
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.7827827827827828,
+        "recall": 0.782,
+        "f1": 0.7823911955977989,
+        "support": 1000,
+        "correct": 782
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.8442776735459663,
+        "recall": 0.9,
+        "f1": 0.8712487899322362,
+        "support": 1000,
+        "correct": 900
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.6898803046789989,
+        "recall": 0.634,
+        "f1": 0.6607608129233976,
+        "support": 1000,
+        "correct": 634
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.5970149253731343,
+        "recall": 0.56,
+        "f1": 0.5779153766769866,
+        "support": 1000,
+        "correct": 560
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.7740112994350282,
+        "recall": 0.685,
+        "f1": 0.726790450928382,
+        "support": 1000,
+        "correct": 685
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.6569709127382146,
+        "recall": 0.655,
+        "f1": 0.655983975963946,
+        "support": 1000,
+        "correct": 655
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.791219512195122,
+        "recall": 0.811,
+        "f1": 0.8009876543209876,
+        "support": 1000,
+        "correct": 811
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.7168367346938775,
+        "recall": 0.843,
+        "f1": 0.7748161764705882,
+        "support": 1000,
+        "correct": 843
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8583420776495279,
+        "recall": 0.818,
+        "f1": 0.8376856118791604,
+        "support": 1000,
+        "correct": 818
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.8071017274472169,
+        "recall": 0.841,
+        "f1": 0.8237022526934378,
+        "support": 1000,
+        "correct": 841
+      }
+    ]
+  },
+  {
+    "exp_name": "E2_bn",
+    "description": "E1 + BatchNorm（模型自带 BN，去掉 Dropout）",
+    "model": "simple_cnn",
+    "test_acc": 0.7688,
+    "test_loss": 0.832720932006836,
+    "best_val_acc": 0.7818,
+    "best_epoch": 21,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.55,
+    "use_aug": false,
+    "aug_level": "basic",
+    "scheduler": "none",
+    "optimizer": "sgd",
+    "dropout": 0.0,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.7688,
+      "macro_precision": 0.7726441504239662,
+      "macro_recall": 0.7688,
+      "macro_f1": 0.7691958204206077,
+      "weighted_recall": 0.7688,
+      "weighted_f1": 0.7691958204206076,
+      "num_samples": 10000,
+      "num_correct": 7688
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.805050505050505,
+        "recall": 0.797,
+        "f1": 0.801005025125628,
+        "support": 1000,
+        "correct": 797
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9147121535181236,
+        "recall": 0.858,
+        "f1": 0.8854489164086687,
+        "support": 1000,
+        "correct": 858
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7138157894736842,
+        "recall": 0.651,
+        "f1": 0.6809623430962343,
+        "support": 1000,
+        "correct": 651
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.629424778761062,
+        "recall": 0.569,
+        "f1": 0.597689075630252,
+        "support": 1000,
+        "correct": 569
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.6567411083540116,
+        "recall": 0.794,
+        "f1": 0.7188773200543233,
+        "support": 1000,
+        "correct": 794
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.6491862567811935,
+        "recall": 0.718,
+        "f1": 0.6818613485280152,
+        "support": 1000,
+        "correct": 718
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8616557734204793,
+        "recall": 0.791,
+        "f1": 0.8248175182481752,
+        "support": 1000,
+        "correct": 791
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.7690839694656488,
+        "recall": 0.806,
+        "f1": 0.7871093750000001,
+        "support": 1000,
+        "correct": 806
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8516377649325626,
+        "recall": 0.884,
+        "f1": 0.8675171736997055,
+        "support": 1000,
+        "correct": 884
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.8751334044823906,
+        "recall": 0.82,
+        "f1": 0.8466701084150748,
+        "support": 1000,
+        "correct": 820
+      }
+    ]
+  },
+  {
+    "exp_name": "E3_bn_aug",
+    "description": "E2 + 数据增强（RandomCrop + HorizontalFlip）",
+    "model": "simple_cnn",
+    "test_acc": 0.7688,
+    "test_loss": 0.832720932006836,
+    "best_val_acc": 0.7818,
+    "best_epoch": 21,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.56,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "none",
+    "optimizer": "sgd",
+    "dropout": 0.0,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.7688,
+      "macro_precision": 0.7726441504239662,
+      "macro_recall": 0.7688,
+      "macro_f1": 0.7691958204206077,
+      "weighted_recall": 0.7688,
+      "weighted_f1": 0.7691958204206076,
+      "num_samples": 10000,
+      "num_correct": 7688
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.805050505050505,
+        "recall": 0.797,
+        "f1": 0.801005025125628,
+        "support": 1000,
+        "correct": 797
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9147121535181236,
+        "recall": 0.858,
+        "f1": 0.8854489164086687,
+        "support": 1000,
+        "correct": 858
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7138157894736842,
+        "recall": 0.651,
+        "f1": 0.6809623430962343,
+        "support": 1000,
+        "correct": 651
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.629424778761062,
+        "recall": 0.569,
+        "f1": 0.597689075630252,
+        "support": 1000,
+        "correct": 569
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.6567411083540116,
+        "recall": 0.794,
+        "f1": 0.7188773200543233,
+        "support": 1000,
+        "correct": 794
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.6491862567811935,
+        "recall": 0.718,
+        "f1": 0.6818613485280152,
+        "support": 1000,
+        "correct": 718
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8616557734204793,
+        "recall": 0.791,
+        "f1": 0.8248175182481752,
+        "support": 1000,
+        "correct": 791
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.7690839694656488,
+        "recall": 0.806,
+        "f1": 0.7871093750000001,
+        "support": 1000,
+        "correct": 806
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8516377649325626,
+        "recall": 0.884,
+        "f1": 0.8675171736997055,
+        "support": 1000,
+        "correct": 884
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.8751334044823906,
+        "recall": 0.82,
+        "f1": 0.8466701084150748,
+        "support": 1000,
+        "correct": 820
+      }
+    ]
+  },
+  {
+    "exp_name": "E4_bn_aug_drop",
+    "description": "E3 + Dropout(0.5)",
+    "model": "simple_cnn",
+    "test_acc": 0.7905,
+    "test_loss": 0.6188947474956512,
+    "best_val_acc": 0.7944,
+    "best_epoch": 26,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.61,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "none",
+    "optimizer": "sgd",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.7905,
+      "macro_precision": 0.7911062661585003,
+      "macro_recall": 0.7905,
+      "macro_f1": 0.7877323620396302,
+      "weighted_recall": 0.7905,
+      "weighted_f1": 0.78773236203963,
+      "num_samples": 10000,
+      "num_correct": 7905
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.7264537264537264,
+        "recall": 0.887,
+        "f1": 0.7987393066186402,
+        "support": 1000,
+        "correct": 887
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.8348056537102474,
+        "recall": 0.945,
+        "f1": 0.8864915572232646,
+        "support": 1000,
+        "correct": 945
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7452380952380953,
+        "recall": 0.626,
+        "f1": 0.6804347826086957,
+        "support": 1000,
+        "correct": 626
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.6719636776390465,
+        "recall": 0.592,
+        "f1": 0.629452418926103,
+        "support": 1000,
+        "correct": 592
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.7307001795332136,
+        "recall": 0.814,
+        "f1": 0.7701040681173131,
+        "support": 1000,
+        "correct": 814
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.7818831942789034,
+        "recall": 0.656,
+        "f1": 0.7134312126155519,
+        "support": 1000,
+        "correct": 656
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8402848423194303,
+        "recall": 0.826,
+        "f1": 0.8330811901159859,
+        "support": 1000,
+        "correct": 826
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.7920072661217076,
+        "recall": 0.872,
+        "f1": 0.8300809138505473,
+        "support": 1000,
+        "correct": 872
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.9203056768558951,
+        "recall": 0.843,
+        "f1": 0.8799582463465552,
+        "support": 1000,
+        "correct": 843
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.8674203494347379,
+        "recall": 0.844,
+        "f1": 0.8555499239736442,
+        "support": 1000,
+        "correct": 844
+      }
+    ]
+  },
+  {
+    "exp_name": "E5_full",
+    "description": "E4 + 余弦退火学习率调度（最终基线模型）",
+    "model": "simple_cnn",
+    "test_acc": 0.83,
+    "test_loss": 0.5062261558532715,
+    "best_val_acc": 0.841,
+    "best_epoch": 28,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.63,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.83,
+      "macro_precision": 0.8292077909216534,
+      "macro_recall": 0.8300000000000001,
+      "macro_f1": 0.8293224592235561,
+      "weighted_recall": 0.83,
+      "weighted_f1": 0.829322459223556,
+      "num_samples": 10000,
+      "num_correct": 8300
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8187078109932497,
+        "recall": 0.849,
+        "f1": 0.833578792341679,
+        "support": 1000,
+        "correct": 849
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9086444007858546,
+        "recall": 0.925,
+        "f1": 0.9167492566897918,
+        "support": 1000,
+        "correct": 925
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7686567164179104,
+        "recall": 0.721,
+        "f1": 0.7440660474716202,
+        "support": 1000,
+        "correct": 721
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.6990972918756269,
+        "recall": 0.697,
+        "f1": 0.6980470706059088,
+        "support": 1000,
+        "correct": 697
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.8076923076923077,
+        "recall": 0.819,
+        "f1": 0.8133068520357497,
+        "support": 1000,
+        "correct": 819
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.7852564102564102,
+        "recall": 0.735,
+        "f1": 0.7592975206611571,
+        "support": 1000,
+        "correct": 735
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8549172346640701,
+        "recall": 0.878,
+        "f1": 0.866304884065121,
+        "support": 1000,
+        "correct": 878
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.8446788111217641,
+        "recall": 0.881,
+        "f1": 0.8624571708272148,
+        "support": 1000,
+        "correct": 881
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8941176470588236,
+        "recall": 0.912,
+        "f1": 0.902970297029703,
+        "support": 1000,
+        "correct": 912
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9103092783505154,
+        "recall": 0.883,
+        "f1": 0.8964467005076142,
+        "support": 1000,
+        "correct": 883
+      }
+    ]
+  },
+  {
+    "exp_name": "E6_resnet18",
+    "description": "架构对比：ResNet18 (CIFAR版)，无预训练",
+    "model": "resnet18",
+    "test_acc": 0.8567,
+    "test_loss": 0.4889561562538147,
+    "best_val_acc": 0.864,
+    "best_epoch": 29,
+    "num_params": 11173962,
+    "epochs_run": 30,
+    "train_time_min": 11.14,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.0,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.8567,
+      "macro_precision": 0.8556731364026385,
+      "macro_recall": 0.8567,
+      "macro_f1": 0.8558858905197881,
+      "weighted_recall": 0.8567,
+      "weighted_f1": 0.8558858905197881,
+      "num_samples": 10000,
+      "num_correct": 8567
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.861568247821878,
+        "recall": 0.89,
+        "f1": 0.8755533694048205,
+        "support": 1000,
+        "correct": 890
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9307616221562809,
+        "recall": 0.941,
+        "f1": 0.9358528095474887,
+        "support": 1000,
+        "correct": 941
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.8324324324324325,
+        "recall": 0.77,
+        "f1": 0.8000000000000002,
+        "support": 1000,
+        "correct": 770
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.7372881355932204,
+        "recall": 0.696,
+        "f1": 0.7160493827160493,
+        "support": 1000,
+        "correct": 696
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.8290258449304175,
+        "recall": 0.834,
+        "f1": 0.831505483549352,
+        "support": 1000,
+        "correct": 834
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.785,
+        "recall": 0.785,
+        "f1": 0.785,
+        "support": 1000,
+        "correct": 785
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8582230623818525,
+        "recall": 0.908,
+        "f1": 0.8824101068999028,
+        "support": 1000,
+        "correct": 908
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.896,
+        "recall": 0.896,
+        "f1": 0.8960000000000001,
+        "support": 1000,
+        "correct": 896
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.9020368574199806,
+        "recall": 0.93,
+        "f1": 0.915805022156573,
+        "support": 1000,
+        "correct": 930
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9243951612903226,
+        "recall": 0.917,
+        "f1": 0.9206827309236947,
+        "support": 1000,
+        "correct": 917
+      }
+    ]
+  },
+  {
+    "exp_name": "E7_resnet18_se",
+    "description": "架构对比：ResNet18 + SE 通道注意力（创新）",
+    "model": "resnet18_se",
+    "test_acc": 0.8489,
+    "test_loss": 0.49081333446502684,
+    "best_val_acc": 0.8606,
+    "best_epoch": 27,
+    "num_params": 11263042,
+    "epochs_run": 30,
+    "train_time_min": 13.42,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.0,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.8489,
+      "macro_precision": 0.8484346462903083,
+      "macro_recall": 0.8489000000000001,
+      "macro_f1": 0.8484835273693859,
+      "weighted_recall": 0.8489,
+      "weighted_f1": 0.8484835273693858,
+      "num_samples": 10000,
+      "num_correct": 8489
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8431558935361216,
+        "recall": 0.887,
+        "f1": 0.8645224171539961,
+        "support": 1000,
+        "correct": 887
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9281437125748503,
+        "recall": 0.93,
+        "f1": 0.929070929070929,
+        "support": 1000,
+        "correct": 930
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.8023255813953488,
+        "recall": 0.759,
+        "f1": 0.7800616649537513,
+        "support": 1000,
+        "correct": 759
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.7091633466135459,
+        "recall": 0.712,
+        "f1": 0.7105788423153693,
+        "support": 1000,
+        "correct": 712
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.8389328063241107,
+        "recall": 0.849,
+        "f1": 0.8439363817097416,
+        "support": 1000,
+        "correct": 849
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.7819314641744548,
+        "recall": 0.753,
+        "f1": 0.7671930718288336,
+        "support": 1000,
+        "correct": 753
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8696498054474708,
+        "recall": 0.894,
+        "f1": 0.8816568047337278,
+        "support": 1000,
+        "correct": 894
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.8901322482197355,
+        "recall": 0.875,
+        "f1": 0.8825012607160867,
+        "support": 1000,
+        "correct": 875
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.9099804305283757,
+        "recall": 0.93,
+        "f1": 0.9198813056379822,
+        "support": 1000,
+        "correct": 930
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9109311740890689,
+        "recall": 0.9,
+        "f1": 0.9054325955734406,
+        "support": 1000,
+        "correct": 900
+      }
+    ]
+  },
+  {
+    "exp_name": "E8_pretrained",
+    "description": "预训练微调：ImageNet ResNet18 迁移到 CIFAR-10",
+    "model": "pretrained_resnet18",
+    "test_acc": 0.9438,
+    "test_loss": 0.22067308378219605,
+    "best_val_acc": 0.947,
+    "best_epoch": 12,
+    "num_params": 11173962,
+    "epochs_run": 30,
+    "train_time_min": 12.02,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.1,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.9438,
+      "macro_precision": 0.9439007762090468,
+      "macro_recall": 0.9437999999999999,
+      "macro_f1": 0.9438092030618239,
+      "weighted_recall": 0.9438,
+      "weighted_f1": 0.9438092030618239,
+      "num_samples": 10000,
+      "num_correct": 9438
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.943952802359882,
+        "recall": 0.96,
+        "f1": 0.9519087754090233,
+        "support": 1000,
+        "correct": 960
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9633663366336633,
+        "recall": 0.973,
+        "f1": 0.9681592039800996,
+        "support": 1000,
+        "correct": 973
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.943031536113937,
+        "recall": 0.927,
+        "f1": 0.9349470499243571,
+        "support": 1000,
+        "correct": 927
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.868836291913215,
+        "recall": 0.881,
+        "f1": 0.8748758689175768,
+        "support": 1000,
+        "correct": 881
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.9357072205736894,
+        "recall": 0.946,
+        "f1": 0.940825459970164,
+        "support": 1000,
+        "correct": 946
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.9115853658536586,
+        "recall": 0.897,
+        "f1": 0.904233870967742,
+        "support": 1000,
+        "correct": 897
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.9632936507936508,
+        "recall": 0.971,
+        "f1": 0.9671314741035857,
+        "support": 1000,
+        "correct": 971
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.9725330620549338,
+        "recall": 0.956,
+        "f1": 0.9641956631366615,
+        "support": 1000,
+        "correct": 956
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.9670658682634731,
+        "recall": 0.969,
+        "f1": 0.968031968031968,
+        "support": 1000,
+        "correct": 969
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9696356275303644,
+        "recall": 0.958,
+        "f1": 0.9637826961770624,
+        "support": 1000,
+        "correct": 958
+      }
+    ]
+  },
+  {
+    "exp_name": "E9_scheduler_step",
+    "description": "优化策略对比：MultiStepLR 替代 CosineAnnealingLR",
+    "model": "simple_cnn",
+    "test_acc": 0.8101,
+    "test_loss": 0.5532338426589966,
+    "best_val_acc": 0.82,
+    "best_epoch": 29,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.5,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "step",
+    "optimizer": "sgd",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.8101,
+      "macro_precision": 0.8090213612885208,
+      "macro_recall": 0.8100999999999999,
+      "macro_f1": 0.8093324561103501,
+      "weighted_recall": 0.8101,
+      "weighted_f1": 0.8093324561103499,
+      "num_samples": 10000,
+      "num_correct": 8101
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8105769230769231,
+        "recall": 0.843,
+        "f1": 0.8264705882352942,
+        "support": 1000,
+        "correct": 843
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9086345381526104,
+        "recall": 0.905,
+        "f1": 0.906813627254509,
+        "support": 1000,
+        "correct": 905
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7353255069370331,
+        "recall": 0.689,
+        "f1": 0.7114093959731543,
+        "support": 1000,
+        "correct": 689
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.6565656565656566,
+        "recall": 0.65,
+        "f1": 0.6532663316582915,
+        "support": 1000,
+        "correct": 650
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.7754114230396902,
+        "recall": 0.801,
+        "f1": 0.7879980324643385,
+        "support": 1000,
+        "correct": 801
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.75,
+        "recall": 0.705,
+        "f1": 0.7268041237113401,
+        "support": 1000,
+        "correct": 705
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8382066276803118,
+        "recall": 0.86,
+        "f1": 0.8489634748272458,
+        "support": 1000,
+        "correct": 860
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.8396871945259042,
+        "recall": 0.859,
+        "f1": 0.8492338111715274,
+        "support": 1000,
+        "correct": 859
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8992015968063872,
+        "recall": 0.901,
+        "f1": 0.9000999000999,
+        "support": 1000,
+        "correct": 901
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.876604146100691,
+        "recall": 0.888,
+        "f1": 0.8822652757078987,
+        "support": 1000,
+        "correct": 888
+      }
+    ]
+  },
+  {
+    "exp_name": "E10_label_smoothing",
+    "description": "优化策略对比：Label Smoothing (0.1) 正则化",
+    "model": "simple_cnn",
+    "test_acc": 0.8351,
+    "test_loss": 0.9097792644500733,
+    "best_val_acc": 0.8434,
+    "best_epoch": 28,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.7,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.1,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.8351,
+      "macro_precision": 0.8342425580963523,
+      "macro_recall": 0.8351000000000001,
+      "macro_f1": 0.8344174962654204,
+      "weighted_recall": 0.8351,
+      "weighted_f1": 0.8344174962654203,
+      "num_samples": 10000,
+      "num_correct": 8351
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8271844660194175,
+        "recall": 0.852,
+        "f1": 0.8394088669950739,
+        "support": 1000,
+        "correct": 852
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9174950298210736,
+        "recall": 0.923,
+        "f1": 0.9202392821535393,
+        "support": 1000,
+        "correct": 923
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7801268498942917,
+        "recall": 0.738,
+        "f1": 0.7584789311408017,
+        "support": 1000,
+        "correct": 738
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.7065439672801636,
+        "recall": 0.691,
+        "f1": 0.698685540950455,
+        "support": 1000,
+        "correct": 691
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.83125,
+        "recall": 0.798,
+        "f1": 0.8142857142857143,
+        "support": 1000,
+        "correct": 798
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.7820773930753564,
+        "recall": 0.768,
+        "f1": 0.7749747729566094,
+        "support": 1000,
+        "correct": 768
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8417132216014898,
+        "recall": 0.904,
+        "f1": 0.8717454194792671,
+        "support": 1000,
+        "correct": 904
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.8683693516699411,
+        "recall": 0.884,
+        "f1": 0.8761149653121904,
+        "support": 1000,
+        "correct": 884
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8928220255653884,
+        "recall": 0.908,
+        "f1": 0.9003470500743679,
+        "support": 1000,
+        "correct": 908
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.8948432760364005,
+        "recall": 0.885,
+        "f1": 0.8898944193061841,
+        "support": 1000,
+        "correct": 885
+      }
+    ]
+  },
+  {
+    "exp_name": "E11_earlystop",
+    "description": "优化策略对比：早停（patience=5）",
+    "model": "simple_cnn",
+    "test_acc": 0.83,
+    "test_loss": 0.5062261558532715,
+    "best_val_acc": 0.841,
+    "best_epoch": 28,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.61,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 5,
+    "overall": {
+      "overall_accuracy": 0.83,
+      "macro_precision": 0.8292077909216534,
+      "macro_recall": 0.8300000000000001,
+      "macro_f1": 0.8293224592235561,
+      "weighted_recall": 0.83,
+      "weighted_f1": 0.829322459223556,
+      "num_samples": 10000,
+      "num_correct": 8300
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8187078109932497,
+        "recall": 0.849,
+        "f1": 0.833578792341679,
+        "support": 1000,
+        "correct": 849
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9086444007858546,
+        "recall": 0.925,
+        "f1": 0.9167492566897918,
+        "support": 1000,
+        "correct": 925
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7686567164179104,
+        "recall": 0.721,
+        "f1": 0.7440660474716202,
+        "support": 1000,
+        "correct": 721
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.6990972918756269,
+        "recall": 0.697,
+        "f1": 0.6980470706059088,
+        "support": 1000,
+        "correct": 697
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.8076923076923077,
+        "recall": 0.819,
+        "f1": 0.8133068520357497,
+        "support": 1000,
+        "correct": 819
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.7852564102564102,
+        "recall": 0.735,
+        "f1": 0.7592975206611571,
+        "support": 1000,
+        "correct": 735
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8549172346640701,
+        "recall": 0.878,
+        "f1": 0.866304884065121,
+        "support": 1000,
+        "correct": 878
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.8446788111217641,
+        "recall": 0.881,
+        "f1": 0.8624571708272148,
+        "support": 1000,
+        "correct": 881
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8941176470588236,
+        "recall": 0.912,
+        "f1": 0.902970297029703,
+        "support": 1000,
+        "correct": 912
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9103092783505154,
+        "recall": 0.883,
+        "f1": 0.8964467005076142,
+        "support": 1000,
+        "correct": 883
+      }
+    ]
+  },
+  {
+    "exp_name": "E12_adamw",
+    "description": "优化策略对比：AdamW + OneCycleLR",
+    "model": "simple_cnn",
+    "test_acc": 0.7329,
+    "test_loss": 0.7769748176574707,
+    "best_val_acc": 0.7234,
+    "best_epoch": 30,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.69,
+    "use_aug": true,
+    "aug_level": "basic",
+    "scheduler": "onecycle",
+    "optimizer": "adamw",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.7329,
+      "macro_precision": 0.7291794984532125,
+      "macro_recall": 0.7329,
+      "macro_f1": 0.7299147583416545,
+      "weighted_recall": 0.7329,
+      "weighted_f1": 0.7299147583416546,
+      "num_samples": 10000,
+      "num_correct": 7329
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.7243293246993524,
+        "recall": 0.783,
+        "f1": 0.7525228255646325,
+        "support": 1000,
+        "correct": 783
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.8185291308500477,
+        "recall": 0.857,
+        "f1": 0.8373229115779189,
+        "support": 1000,
+        "correct": 857
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.6456521739130435,
+        "recall": 0.594,
+        "f1": 0.6187499999999999,
+        "support": 1000,
+        "correct": 594
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.5953827460510328,
+        "recall": 0.49,
+        "f1": 0.5375754251234229,
+        "support": 1000,
+        "correct": 490
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.656934306569343,
+        "recall": 0.72,
+        "f1": 0.6870229007633587,
+        "support": 1000,
+        "correct": 720
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.6609257265877287,
+        "recall": 0.614,
+        "f1": 0.6365992742353551,
+        "support": 1000,
+        "correct": 614
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.7690857681432611,
+        "recall": 0.816,
+        "f1": 0.7918486171761281,
+        "support": 1000,
+        "correct": 816
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.7776689520078355,
+        "recall": 0.794,
+        "f1": 0.7857496288965858,
+        "support": 1000,
+        "correct": 794
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8153846153846154,
+        "recall": 0.848,
+        "f1": 0.8313725490196078,
+        "support": 1000,
+        "correct": 848
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.8279022403258656,
+        "recall": 0.813,
+        "f1": 0.8203834510595358,
+        "support": 1000,
+        "correct": 813
+      }
+    ]
+  },
+  {
+    "exp_name": "E13_strong_aug",
+    "description": "增强策略对比：强增强（+ColorJitter + RandomErasing）",
+    "model": "simple_cnn",
+    "test_acc": 0.83,
+    "test_loss": 0.5062261558532715,
+    "best_val_acc": 0.841,
+    "best_epoch": 28,
+    "num_params": 620810,
+    "epochs_run": 30,
+    "train_time_min": 1.66,
+    "use_aug": true,
+    "aug_level": "strong",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.5,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.83,
+      "macro_precision": 0.8292077909216534,
+      "macro_recall": 0.8300000000000001,
+      "macro_f1": 0.8293224592235561,
+      "weighted_recall": 0.83,
+      "weighted_f1": 0.829322459223556,
+      "num_samples": 10000,
+      "num_correct": 8300
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8187078109932497,
+        "recall": 0.849,
+        "f1": 0.833578792341679,
+        "support": 1000,
+        "correct": 849
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9086444007858546,
+        "recall": 0.925,
+        "f1": 0.9167492566897918,
+        "support": 1000,
+        "correct": 925
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.7686567164179104,
+        "recall": 0.721,
+        "f1": 0.7440660474716202,
+        "support": 1000,
+        "correct": 721
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.6990972918756269,
+        "recall": 0.697,
+        "f1": 0.6980470706059088,
+        "support": 1000,
+        "correct": 697
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.8076923076923077,
+        "recall": 0.819,
+        "f1": 0.8133068520357497,
+        "support": 1000,
+        "correct": 819
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.7852564102564102,
+        "recall": 0.735,
+        "f1": 0.7592975206611571,
+        "support": 1000,
+        "correct": 735
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.8549172346640701,
+        "recall": 0.878,
+        "f1": 0.866304884065121,
+        "support": 1000,
+        "correct": 878
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.8446788111217641,
+        "recall": 0.881,
+        "f1": 0.8624571708272148,
+        "support": 1000,
+        "correct": 881
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.8941176470588236,
+        "recall": 0.912,
+        "f1": 0.902970297029703,
+        "support": 1000,
+        "correct": 912
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9103092783505154,
+        "recall": 0.883,
+        "f1": 0.8964467005076142,
+        "support": 1000,
+        "correct": 883
+      }
+    ]
+  },
+  {
+    "exp_name": "E14_resnet18_strong",
+    "description": "增强策略对比：ResNet18 + 强增强（创新组合）",
+    "model": "resnet18",
+    "test_acc": 0.8614,
+    "test_loss": 0.46774406900405885,
+    "best_val_acc": 0.8702,
+    "best_epoch": 27,
+    "num_params": 11173962,
+    "epochs_run": 30,
+    "train_time_min": 12.69,
+    "use_aug": true,
+    "aug_level": "strong",
+    "scheduler": "cosine",
+    "optimizer": "sgd",
+    "dropout": 0.1,
+    "use_bn": true,
+    "label_smoothing": 0.0,
+    "early_stop_patience": 0,
+    "overall": {
+      "overall_accuracy": 0.8614,
+      "macro_precision": 0.8609378392312592,
+      "macro_recall": 0.8614,
+      "macro_f1": 0.861026876051225,
+      "weighted_recall": 0.8614,
+      "weighted_f1": 0.861026876051225,
+      "num_samples": 10000,
+      "num_correct": 8614
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "airplane",
+        "precision": 0.8647342995169082,
+        "recall": 0.895,
+        "f1": 0.8796068796068797,
+        "support": 1000,
+        "correct": 895
+      },
+      {
+        "class_id": 1,
+        "class_name": "automobile",
+        "precision": 0.9287128712871288,
+        "recall": 0.938,
+        "f1": 0.9333333333333332,
+        "support": 1000,
+        "correct": 938
+      },
+      {
+        "class_id": 2,
+        "class_name": "bird",
+        "precision": 0.8176033934252386,
+        "recall": 0.771,
+        "f1": 0.7936181163149768,
+        "support": 1000,
+        "correct": 771
+      },
+      {
+        "class_id": 3,
+        "class_name": "cat",
+        "precision": 0.7166998011928429,
+        "recall": 0.721,
+        "f1": 0.7188434695912262,
+        "support": 1000,
+        "correct": 721
+      },
+      {
+        "class_id": 4,
+        "class_name": "deer",
+        "precision": 0.8464606181455633,
+        "recall": 0.849,
+        "f1": 0.8477284073889165,
+        "support": 1000,
+        "correct": 849
+      },
+      {
+        "class_id": 5,
+        "class_name": "dog",
+        "precision": 0.8140495867768595,
+        "recall": 0.788,
+        "f1": 0.8008130081300813,
+        "support": 1000,
+        "correct": 788
+      },
+      {
+        "class_id": 6,
+        "class_name": "frog",
+        "precision": 0.874757281553398,
+        "recall": 0.901,
+        "f1": 0.8876847290640395,
+        "support": 1000,
+        "correct": 901
+      },
+      {
+        "class_id": 7,
+        "class_name": "horse",
+        "precision": 0.9065326633165829,
+        "recall": 0.902,
+        "f1": 0.9042606516290727,
+        "support": 1000,
+        "correct": 902
+      },
+      {
+        "class_id": 8,
+        "class_name": "ship",
+        "precision": 0.9179841897233202,
+        "recall": 0.929,
+        "f1": 0.9234592445328033,
+        "support": 1000,
+        "correct": 929
+      },
+      {
+        "class_id": 9,
+        "class_name": "truck",
+        "precision": 0.9218436873747495,
+        "recall": 0.92,
+        "f1": 0.920920920920921,
+        "support": 1000,
+        "correct": 920
+      }
+    ]
+  }
+]
